@@ -5,6 +5,28 @@
 
 ---
 
+<div align="center">
+
+<img src="figures/liquid-snapshots.gif" alt="Two reported simulation snapshots at 0.1 and 4 hours; this is a comparison, not a continuous recording." width="680">
+
+<sub>Two reported simulation snapshots at 0.1 and 4 hours; this is a comparison, not a continuous recording.</sub>
+
+</div>
+
+## Project at a glance
+
+| | |
+| --- | --- |
+| **Problem** | How do internal diffusion and evaporation interact in a closed vessel? |
+| **Method** | Couple liquid diffusion, interfacial mass transfer and vapor accumulation in a numerical model. |
+| **Result and scope** | The supplied examples show early and later concentration fields; conservation and convergence require further checks. |
+
+**Contents:** [Project overview](#project-overview) · [Physical system and assumptions](#physical-system-and-assumptions) · [Model formulation](#model-formulation) · [Numerical approach](#numerical-approach) · [Example results](#example-results) · [Extended model](#extended-model) · [Repository contents](#repository-contents) · [Running locally](#running-locally) · [or](#or) · [Limitations and future checks](#limitations-and-future-checks)
+
+**Related projects:** [heat-transfer simulation](https://github.com/AmirHajibeygi/Solar-Panel-Heat-Transfer)
+
+---
+
 > **Python setup:** Install the project dependencies with `python -m pip install -r requirements.txt`. Versions are unpinned; see the setup and limitations below for external software and configuration.
 
 ## Project overview
@@ -59,6 +81,8 @@ The base model uses spherical finite-volume geometry on a radial–angular grid.
 The report discusses stability, analytical comparisons, conservation, and grid/time-step convergence. Those statements describe the original project's reported analysis; no independent convergence or conservation study was run while preparing this repository. For a new case, verify results with grid refinement, time-step refinement, per-component mass balances, and sensitivity to the flux limiter and stopping criteria.
 
 ## Example results
+
+The animated cover compares two still frames from the reported run at **0.1 and 4 hours**. It does not show the intermediate trajectory or a new simulation.
 
 The following figures are selected from the supplied project report. They illustrate its reference scenario and should be interpreted as results of that implementation and parameter set.
 

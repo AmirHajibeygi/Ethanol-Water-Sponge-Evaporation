@@ -1,5 +1,7 @@
 # Ethanol–Water Evaporation from a Spherical Sponge in a Sealed Container
 
+> **Python setup:** Install the project dependencies with `python -m pip install -r requirements.txt`. Versions are unpinned; see the setup and limitations below for external software and configuration.
+
 ## Project overview
 
 This project simulates the evaporation of an ethanol–water mixture from a porous spherical sponge placed in a closed, nitrogen-filled vessel. It couples diffusion inside the sponge with evaporation from the exposed surface and the accumulation of ethanol and water vapor in a finite gas volume. A browser interface lets the user run simulations and visualize predicted concentration fields and gas-phase histories.
